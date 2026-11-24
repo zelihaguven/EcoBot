@@ -1,3 +1,5 @@
+> **This project moved to [sustainability-tools/EcoBot](https://github.com/zelihaguven/sustainability-tools/tree/main/EcoBot).** This repository is archived and read-only. New work happens in the new location, which keeps the full commit history.
+
 # 🌱 Sustainability Decision Support Tool
 
 A comprehensive web application developed using modern web technologies to analyze the environmental impact of your packaging choices and help you make sustainable decisions.
